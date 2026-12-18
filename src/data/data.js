@@ -64,7 +64,7 @@ export const projectsData = [
     id: 'i',
     title: `API-connected.`,
     subtitle: `Data driven.`,
-    description: `I have a deep passion for the Premier League, which inspired me to create this website using a football data API. Demonstrating my expertise in React development, SCSS styling, API integration, and build tools, this platform showcases my web development skills.`,
+    description: `I have a deep passion for the Premier League, which inspired me to create this website using a football data API. A full stack app featuring a React frontend, Node/Express backend, and a SQLite database synced daily via GitHub Actions. Deployed on Render with a custom REST API serving live EPL data.`,
     tags: [`react`, `scss`, `api`, `js`, `webpack`],
     image: { filename: `soccer-v2.webp`, alt: 'Soccer states website screenshot' },
     repo: `https://github.com/brad0s/soccer-app`,
