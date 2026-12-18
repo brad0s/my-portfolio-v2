@@ -1,6 +1,12 @@
 import React from 'react';
-import * as Fa from 'react-icons/fa';
+import { FaTwitter, FaLinkedin, FaGithub, FaShareAltSquare } from 'react-icons/fa';
 import { footerData } from '../../data/data';
+
+const networkIcons = {
+  Twitter: FaTwitter,
+  Linkedin: FaLinkedin,
+  Github: FaGithub,
+};
 
 function Footer() {
   const { networks, copyright } = footerData;
@@ -9,8 +15,7 @@ function Footer() {
       <div className="Footer__networks">
         {networks.map((network) => {
           const { name, url } = network;
-          const iconName = `Fa${name}`;
-          const icon = Fa[iconName];
+          const Icon = networkIcons[name] || FaShareAltSquare;
           return (
             <div className="Network" key={name}>
               <a
@@ -18,7 +23,7 @@ function Footer() {
                 className="Network__link"
                 aria-label={`Link to ${name}`}
               >
-                {React.createElement(icon) || <Fa.FaShareAltSquare />}
+                <Icon />
               </a>
             </div>
           );
