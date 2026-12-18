@@ -12,6 +12,8 @@ const ThemeToggle = ({ toggleTheme, theme }) => {
         id="switch"
         name="switch"
         className="Theme-switch__checkbox"
+        aria-label="Light theme"
+        checked={theme === 'light'}
         onChange={() => toggleTheme()}
       />
 

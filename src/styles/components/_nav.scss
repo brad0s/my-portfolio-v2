@@ -152,6 +152,10 @@
           opacity: 0;
           margin: 0;
           position: absolute;
+          &:focus-visible + label {
+            outline: 2px solid var(--theme-on-surface);
+            outline-offset: 4px;
+          }
           &:checked + label:after {
             left: calc(100% + 3px);
             transform: translate(-100%, -25%);
