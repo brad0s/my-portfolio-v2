@@ -57,15 +57,19 @@
       list-style-type: none;
       padding: 0;
       display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.75rem;
       font-size: 0.875rem;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       font-weight: 600;
       &__item {
+        display: flex;
+        align-items: center;
         &:not(:first-child):before {
           content: '•';
           color: var(--theme-secondary);
-          margin: 0 0.75rem;
+          margin: 0 0.75rem 0 0;
           font-weight: 900;
         }
       }
