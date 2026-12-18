@@ -18,7 +18,7 @@ const Snippet = ({ snippet }) => {
           src={embed}
           title={title}
           height={height}
-          loading='eager'
+          loading='lazy'
           allowFullScreen
           style={{ width: '100%', border: 0 }}
         />
