@@ -16,6 +16,8 @@ function About() {
           <h2 className='About__content__title'>{title}</h2>
           <img
             className='About__content__pic'
+            width='288'
+            height='305'
             src={theme === 'dark' ? profileDark : profileLight}
             alt='Personal Avatar'
           />
