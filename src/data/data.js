@@ -174,6 +174,37 @@ export const projectsData = [
   // },
 ];
 
+export const snippetsData = [
+  {
+    id: 'a',
+    title: `Custom Hero Card Carousel`,
+    description: `Custom card carousel showcases a slider with smooth card transitions.`,
+    embed: `https://codepen.io/brad0s/embed/zYGMKZE?default-tab=result`,
+    height: 440,
+  },
+  {
+    id: 'a',
+    title: `Custom Image Text Scroller`,
+    description: `Custom image text scroller showcases a slider with smooth image and text transitions.`,
+    embed: `https://codepen.io/editor/brad0s/embed/01a0ac19-9a51-756b-806d-10f6a3b06523?default-tab=result`,
+    height: 440,
+  },
+  {
+    id: 'b',
+    title: `Custom Wheel Slider`,
+    description: `Component that slides like a wheel.`,
+    embed: `https://codepen.io/editor/brad0s/embed/01a0a937-fa04-7fbd-bd55-af264b7f693f?default-tab=result`,
+    height: 440,
+  },
+  {
+    id: 'c',
+    title: `Custom Horizontal Tab Slides`,
+    description: `Component that has horizontal tab slides. Clicking the tab creates a smooth transition to the corresponding content in a slider view.`,
+    embed: `https://codepen.io/brad0s/embed/QWgWqQP?default-tab=result`,
+    height: 440,
+  },
+];
+
 export const experienceData = [
   {
     id: 'a',
