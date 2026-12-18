@@ -97,11 +97,13 @@
   }
 
   &__navbar {
+    visibility: hidden;
     max-height: 0;
     transition: max-height 300ms ease-in-out;
     overflow: hidden;
     flex-basis: 100%;
     @include breakpoint('sm-desktop') {
+      visibility: visible;
       display: block;
       height: auto;
       overflow: visible;
@@ -182,6 +184,7 @@
       }
     }
     &--expanded {
+      visibility: visible;
       max-height: 200px;
       flex-basis: 100%;
       transition: max-height 300ms ease-in-out;
