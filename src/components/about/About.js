@@ -6,7 +6,7 @@ import { aboutData } from '../../data/data';
 import { ThemeContext } from '../../context/ThemeContext';
 
 function About() {
-  const { title, bio, resume, blog } = aboutData;
+  const { title, bio, buttons } = aboutData;
   const { theme } = useContext(ThemeContext);
   return (
     <section className='About' id='About'>
@@ -33,26 +33,17 @@ function About() {
           ))}
           {/* <Fade bottom> */}
           <div className='About__bio__btn-group'>
-            {resume && (
+            {buttons?.map(({ title, url, target }) => (
               <a
+                key={url}
                 className='About__bio__btn-group__link'
-                target='_blank'
+                target={target}
                 rel='noreferrer'
-                href={resume}
+                href={url}
               >
-                View my resume
+                {title}
               </a>
-            )}
-            {blog && (
-              <a
-                className='About__bio__btn-group__link'
-                target='_blank'
-                rel='noreferrer'
-                href={blog}
-              >
-                Read my blog
-              </a>
-            )}
+            ))}
           </div>
           {/* </Fade> */}
         </div>

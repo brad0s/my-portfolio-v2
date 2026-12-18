@@ -59,6 +59,7 @@ function Nav() {
 
       navData.forEach((item) => {
         const section = document.getElementById(item.url);
+        if (!section) return;
         const sectionTop = section.offsetTop;
         if (scroll >= sectionTop - NAVBAR_OFFSET) {
           setActive(item.id);
