@@ -17,6 +17,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
+    "test:unit": "react-scripts test --watchAll=false --watchman=false --runInBand",
+    "test:e2e": "npm run build && playwright test",
+    "test:all": "npm run test:unit && npm run test:e2e",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
@@ -38,6 +41,7 @@
     ]
   },
   "devDependencies": {
-    "@babel/plugin-proposal-private-property-in-object": "^7.21.11"
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@playwright/test": "1.66.1"
   }
 }
