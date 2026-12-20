@@ -18,11 +18,11 @@ function App() {
         <Nav />
         <Hero />
         <About />
-        <Skills />
         <Projects />
         <Snippets />
         <Experience />
         <Education />
+        <Skills />
         <Footer />
       </ThemeContextProvider>
     </>

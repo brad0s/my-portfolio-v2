@@ -22,6 +22,8 @@ function Footer() {
                 href={url}
                 className="Network__link"
                 aria-label={`Link to ${name}`}
+                target="_blank"
+                rel="noreferrer"
               >
                 <Icon />
               </a>

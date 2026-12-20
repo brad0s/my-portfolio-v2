@@ -12,9 +12,11 @@
   background-color: transparent;
   margin-bottom: -49px;
   transition: background-color 200ms ease-in-out;
+
   @include breakpoint('sm-desktop') {
     margin-bottom: -51px;
   }
+
   &--scroll {
     // backdrop-filter: blur(4px);
     // -webkit-backdrop-filter: blur(4px);
@@ -26,6 +28,7 @@
     &__logo {
       width: 30px;
       height: 30px;
+
       @include breakpoint('sm-desktop') {
         width: 40px;
         height: 40px;
@@ -37,16 +40,19 @@
     border-style: none;
     background-color: transparent;
     border-radius: 4px;
+
     @include breakpoint('sm-desktop') {
       display: none;
     }
+
     &__icon {
       color: var(--theme-on-surface);
       width: 30px;
       height: 20px;
       position: relative;
       display: flex;
-      > span {
+
+      >span {
         position: absolute;
         left: 0;
         right: 0;
@@ -57,37 +63,46 @@
         opacity: 1;
         transform: rotate(0deg);
         transition: all 200ms ease-in-out;
+
         &:nth-child(1) {
           top: 0px;
         }
+
         &:nth-child(2) {
           top: 9px;
         }
+
         &:nth-child(3) {
           top: 18px;
         }
+
         &:nth-child(4),
         &:nth-child(5) {
           top: 9px;
         }
       }
+
       &--expanded {
-        > span {
+        >span {
           transition: top 200ms;
           transition: opacity 200ms 150ms;
+
           &:nth-child(1),
           &:nth-child(2),
           &:nth-child(3) {
             top: 9px;
             opacity: 0;
           }
+
           &:nth-child(4),
           &:nth-child(5) {
             transition: transform 200ms 175ms;
           }
+
           &:nth-child(4) {
             transform: rotate(45deg);
           }
+
           &:nth-child(5) {
             transform: rotate(-45deg);
           }
@@ -102,6 +117,7 @@
     transition: max-height 300ms ease-in-out;
     overflow: hidden;
     flex-basis: 100%;
+
     @include breakpoint('sm-desktop') {
       visibility: visible;
       display: block;
@@ -110,6 +126,7 @@
       flex-basis: 0;
       max-height: none;
     }
+
     &__list {
       list-style-type: none;
       margin: 0;
@@ -117,6 +134,7 @@
       display: flex;
       flex-direction: column;
       align-items: flex-end;
+
       @include breakpoint('sm-desktop') {
         flex-direction: row;
         column-gap: 0.5rem;
@@ -130,20 +148,24 @@
           padding: 0.5rem;
           border-bottom: 1px solid transparent;
           transition: border-bottom 100ms ease-in-out;
+
           &:hover,
           &:focus {
             border-bottom: 1px solid var(--theme-primary);
             transition: all 200ms ease-in-out;
           }
+
           &--active {
             border-bottom: 2px solid var(--theme-primary) !important;
             font-weight: 600;
           }
         }
       }
+
       .Theme-switch {
         padding: 0.5rem;
         position: relative;
+
         &__checkbox {
           top: 0;
           bottom: 0;
@@ -152,15 +174,18 @@
           opacity: 0;
           margin: 0;
           position: absolute;
-          &:focus-visible + label {
+
+          &:focus-visible+label {
             outline: 2px solid var(--theme-on-surface);
             outline-offset: 4px;
           }
-          &:checked + label:after {
+
+          &:checked+label:after {
             left: calc(100% + 3px);
             transform: translate(-100%, -25%);
           }
         }
+
         &__switch {
           display: flex;
           width: 3.75rem;
@@ -170,6 +195,7 @@
           position: relative;
           cursor: pointer;
           border: 2px solid var(--theme-gray-200);
+
           // transition: 0.5s;
           &::after {
             content: '';
@@ -187,11 +213,13 @@
         }
       }
     }
+
     &--expanded {
       visibility: visible;
-      max-height: 200px;
+      max-height: 220px;
       flex-basis: 100%;
       transition: max-height 300ms ease-in-out;
+
       .Nav__navbar__list {
         flex-direction: column;
       }

@@ -5,19 +5,24 @@ export const navData = [
     text: `About`,
   },
   {
-    id: `skills`,
-    url: `Skills`,
-    text: `Skills`,
-  },
-  {
     id: `projects`,
     url: `Projects`,
     text: `Projects`,
   },
   {
+    id: `snippets`,
+    url: `Snippets`,
+    text: `Snippets`,
+  },
+  {
     id: `experience`,
     url: `Experience`,
     text: `Experience`,
+  },
+  {
+    id: `skills`,
+    url: `Skills`,
+    text: `Skills`,
   },
 ];
 
@@ -36,7 +41,7 @@ export const heroData = {
     subTitleAccent: `front end developer`,
     typewriter: ['surfer', 'soccer fan', 'front end developer'],
   },
-  cta: `Know more!`,
+  cta: `Learn more!`,
 };
 
 export const aboutData = {
@@ -55,8 +60,23 @@ export const aboutData = {
       paragraph: `Check out my resume to view all my qualifications!`,
     },
   ],
-  resume: `https://docs.google.com/document/d/e/2PACX-1vTy45cVuqDYyQA-8CV9bajCjscA6eY3pM82O7J2Lc5C6GKcD6XJde2ifi95alPc8w/pub`,
-  blog: `https://brad0s.github.io/`,
+  buttons: [
+    {
+      title: 'Email Me',
+      url: `mailto:bradentwright@yahoo.com`,
+      target: '_blank',
+    },
+    {
+      title: 'View LinkedIn',
+      url: `https://www.linkedin.com/in/braden-wright/`,
+      target: '_blank',
+    },
+    {
+      title: 'Read my blog',
+      url: `https://brad0s.github.io/`,
+      target: '_blank',
+    },
+  ],
 };
 
 export const projectsData = [
@@ -183,7 +203,7 @@ export const snippetsData = [
     height: 440,
   },
   {
-    id: 'a',
+    id: 'd',
     title: `Custom Image Text Scroller`,
     description: `Custom image text scroller showcases a slider with smooth image and text transitions.`,
     embed: `https://codepen.io/editor/brad0s/embed/01a0ac19-9a51-756b-806d-10f6a3b06523?default-tab=result`,
