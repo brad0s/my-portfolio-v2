@@ -203,7 +203,7 @@ export const snippetsData = [
     height: 440,
   },
   {
-    id: 'a',
+    id: 'd',
     title: `Custom Image Text Scroller`,
     description: `Custom image text scroller showcases a slider with smooth image and text transitions.`,
     embed: `https://codepen.io/editor/brad0s/embed/01a0ac19-9a51-756b-806d-10f6a3b06523?default-tab=result`,
