@@ -1,71 +1,98 @@
-# Getting Started with Create React App
+# Braden Wright — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+My personal portfolio showcasing front-end development, professional
+experience, and selected projects.
 
-## Available Scripts
+**[View live site](https://braden-wright.dev/)**
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Project previews with links to live applications and source code
+- Interactive component demos embedded from CodePen
+- Light and dark themes with session persistence
+- Responsive layouts and mobile navigation
+- Scroll-triggered animations
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Built with
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React 18 and JavaScript
+- Sass/SCSS
+- React Icons
+- Create React App
 
-### `npm test`
+## Run locally
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Install Node.js and npm, then:
 
-### `npm run build`
+```bash
+git clone https://github.com/brad0s/my-portfolio-v2.git
+cd my-portfolio-v2
+npm ci
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Open http://localhost:3000.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Production build
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run build
+```
 
-### `npm run eject`
+The generated site is written to `build/`.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Project structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```text
+src/
+├── components/    # Page sections and reusable components
+├── context/       # Theme state
+├── data/          # Project descriptions, experience, and links
+├── images/        # Project screenshots and illustrations
+├── styles/        # Shared styles and component SCSS
+└── utils/         # Intersection Observer hook and image tilt behavior
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Implementation decisions
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **Content:** Project information and links are stored in
+  `src/data/data.js`, making content updates straightforward.
+- **Theming:** React Context manages the selected theme, with CSS
+  custom properties defining the colors.
+- **Animation:** Intersection Observer triggers section animations
+  as content enters the viewport.
+- **Loading performance:** CodePen embeds load lazily, and footer
+  icons use explicit imports to keep the JavaScript bundle small.
 
-## Learn More
+## Validation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The production build and browser checks cover mobile layouts,
+keyboard navigation, theme switching, and deferred embed loading.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Run the component tests:
 
-### Code Splitting
+```bash
+npm run test:unit
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Install Chromium once, then run browser tests against a fresh production build:
 
-### Analyzing the Bundle Size
+```bash
+npx playwright install chromium
+npm run test:e2e
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Run both suites with `npm run test:all`. Browser tests cover page loading,
+navigation targets, mobile keyboard access, theme persistence, project layouts
+at 320px, 390px, and 1280px, and lazy loading of CodePen demos. CodePen responses
+are stubbed so its availability does not affect test results.
 
-### Making a Progressive Web App
+GitHub Actions runs both suites and the production build on pull requests and
+pushes to `main` or `dev`. Failed browser tests include screenshots and traces
+in the uploaded Playwright report. Open a local report with
+`npx playwright show-report`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Contact
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# my-portfolio-v2
+- [LinkedIn](https://www.linkedin.com/in/wright-braden/)
+- [GitHub](https://github.com/brad0s)
